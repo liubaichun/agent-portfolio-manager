@@ -1,0 +1,51 @@
+{
+  "recommendations": [
+    {
+      "rank": 1,
+      "symbol": "000001",
+      "close": 11.08,
+      "shares": 1800,
+      "amount": 19944.0,
+      "weight": 19.9,
+      "signal": "强烈买入📈"
+    },
+    {
+      "rank": 2,
+      "symbol": "000858",
+      "close": 103.27,
+      "shares": 100,
+      "amount": 10327.0,
+      "weight": 10.3,
+      "signal": "强烈买入📈"
+    },
+    {
+      "rank": 3,
+      "symbol": "600887",
+      "close": 26.35,
+      "shares": 700,
+      "amount": 18445.0,
+      "weight": 18.4,
+      "signal": "强烈买入📈"
+    },
+    {
+      "rank": 4,
+      "symbol": "603288",
+      "close": 41.0,
+      "shares": 400,
+      "amount": 16400.0,
+      "weight": 16.4,
+      "signal": "强烈买入📈"
+    },
+    {
+      "rank": 5,
+      "symbol": "000333",
+      "close": 76.35,
+      "shares": 200,
+      "amount": 15270.0,
+      "weight": 15.3,
+      "signal": "强烈买入📈"
+    }
+  ],
+  "total_capital": 100000,
+  "timestamp": "2026-04-01 13:15:16"
+}
